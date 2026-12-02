@@ -40,7 +40,7 @@ jobs:
       - name: Enviar artefato
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist/client
+          path: dist
 
   deploy:
     needs: build
